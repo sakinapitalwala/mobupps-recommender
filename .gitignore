@@ -1,0 +1,29 @@
+# dataset (mounted at runtime; never committed to git)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.env
+.venv/
+venv/
+
+# Build artefacts
+dist/
+build/
+*.egg-info/
+
+# Saved model weights (trained at runtime, not committed)
+model.pkl
+*.pkl
+
+# Test / IDE
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+desktop.ini

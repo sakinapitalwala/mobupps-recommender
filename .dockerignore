@@ -1,0 +1,23 @@
+# data/ is volume-mounted at docker run — never baked into the image
+data/
+
+# No need to ship tests or dev tooling inside the image
+tests/
+conftest.py
+Makefile
+scripts/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Git / IDE
+.git/
+.gitignore
+.idea/
+.vscode/
+
+# Saved weights (trained at startup from mounted data)
+*.pkl
+model.pkl
