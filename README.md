@@ -20,10 +20,10 @@ docker build -t mobupps-recommender .
 
 ```bash
 # Linux / macOS
-docker run --rm -p 8000:8000 -v "$(pwd)/data:/data" mobupps-recommender
+docker run --rm -p 8000:8000 -v "$(pwd)/data:/data" -e OPENBLAS_NUM_THREADS=1 mobupps-recommender
 
 # Windows PowerShell
-docker run --rm -p 8000:8000 -v "${PWD}/data:/data" mobupps-recommender
+docker run --rm -p 8000:8000 -v "${PWD}/data:/data" -e OPENBLAS_NUM_THREADS=1 mobupps-recommender
 ```
 
 The model trains automatically from the mounted `data/` volume on first startup. The service begins accepting requests once training is complete (typically 10–30 seconds depending on hardware).
